@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML: Lists And Tables</title>
+</head>
+<body>
+    <header>
+        <h2>Web Development Course</h2>
+        <!-- Todo: use nav tag -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Day1: Introduction to Web & How Internet Works</a></li>
+                <li><a href="day2.html">Day2:Introduction to HTML</a></li>
+                <li><a href="day3.html">Lecture-3: HTML Lists and Tables</a></li>
+                <li><a href="day4.html">Lecture-4: File Path System</a></li>
+                <li><a href="day5.html">Lecture-5: HTML Forms</a></li>
+                <li><a href="day6.html">Lecture-6: HTML Media</a></li>
+            </ul>
+
+            <hr>
+            <h3>Topics Covered In this Section</h3>
+            <ul>
+                <li><a href="#sec-1">Basic HTML Lists</a>
+                    <ul>
+                        <li><a href="#sub-1-1">Basic HTML Lists</a></li>
+                        <li><a href="#sub-1-2">Nested Lists</a></li>
+                    </ul>
+                </li>
+                <li><a href="#sec-2">HTML Tables</a>
+                    <ul>
+                        <li><a href="#sub-2-1">Basic Tags used in Tables</a></li>
+                        <li><a href="#sub-2-2">Table Sections</a></li>
+                        <li><a href="#sub-2-3">Attributes Of An HTML Table Tag</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <h1>HTML Lists and Tables</h1>
+        <p>HTML provides elements for creating both lists and tables to structure content on a webpage.</p>
+
+        <section id="sec-1">
+            <h2>HTML Lists:</h2>
+            <p>HTML provides elements for creating both simple and nested lists, allowing for structured and hierarchical content presentation.</p>
+            <div id="sub-1-1">
+                <h3>Basic HTML Lists:</h3>
+                <ul>
+                    <li>
+                        <b>Unordered List (&lt;ul&gt;):</b> Used for lists where the order of items is not significant. Items are typically displayed with bullet points.
+                        <pre>
+                            <code>
+                                &lt;ul&gt;
+                                    &lt;li&gt;Item One&lt;/li&gt;
+                                    &lt;li&gt;Item Two&lt;/li&gt;
+                                    &lt;li&gt;Item Three&lt;/li&gt;
+                                &lt;/ul&gt;
+                            </code>
+                        </pre>
+                    </li>
+                    <li>
+                        <b>Ordered List (&lt;ol&gt;):</b> Used for lists where the order of items is important. Items are typically displayed with numbers or letters.
+                        <pre>
+                            <code>
+                                &lt;ol&gt;
+                                    &lt;li&gt;First Item&lt;/li&gt;
+                                    &lt;li&gt;Second Item&lt;/li&gt;
+                                    &lt;li&gt;Third Item&lt;/li&gt;
+                                &lt;/ol&gt;
+                            </code>
+                        </pre>
+                    </li>
+                    <li>
+                        <b>List Items (&lt;li&gt;)</b>: Each individual item within both &lt;ul&gt; and &lt;ol&gt; lists is defined using the &lt;li&gt; tag.
+                    </li>
+                </ul>
+            </div>
+            <div id="sub-1-2">
+                <h3>Nested HTML Lists:</h3>
+                <p>Nested lists are created by placing a new &lt;ul&gt; or &lt;ol&gt; element inside an &lt;li&gt; element of an existing list. This establishes a hierarchical structure.</p>
+                <p><b>Example of a Nestes Unordered List:</b></p>
+                <pre>
+                    <code>
+                        &lt;ul&gt;
+                            &lt;li&gt;Fruits
+                                &lt;ul&gt;
+                                    &lt;li&gt;Apple&lt;/li&gt;
+                                    &lt;li&gt;Banana&lt;/li&gt;
+                                    &lt;li&gt;Orange&lt;/li&gt;
+                                &lt;/ul&gt;
+                            &lt;/li&gt;
+                            &lt;li&gt;Vegetables
+                                &lt;ul&gt;
+                                    &lt;li&gt;Carrot&lt;/li&gt;
+                                    &lt;li&gt;Broccoli&lt;/li&gt;
+                                    &lt;li&gt;Spinach&lt;/li&gt;
+                                &lt;/ul&gt;
+                            &lt;/li&gt;
+                        &lt;/ul&gt;
+                    </code>
+                </pre>
+                <p><b>Example of a Nestes Ordered List:</b></p>
+                <pre>
+                    <code>
+                        &lt;ol&gt;
+                            &lt;li&gt;Fruits
+                                &lt;ol&gt;
+                                    &lt;li&gt;Apple&lt;/li&gt;
+                                    &lt;li&gt;Banana&lt;/li&gt;
+                                    &lt;li&gt;Orange&lt;/li&gt;
+                                &lt;/ol&gt;
+                            &lt;/li&gt;
+                            &lt;li&gt;Vegetables
+                                &lt;ol&gt;
+                                    &lt;li&gt;Carrot&lt;/li&gt;
+                                    &lt;li&gt;Broccoli&lt;/li&gt;
+                                    &lt;li&gt;Spinach&lt;/li&gt;
+                                &lt;/ol&gt;
+                            &lt;/li&gt;
+                        &lt;/ol&gt;
+                    </code>
+                </pre>
+                <p><b>Example of Mixed Nested Lists (Unordered within Ordered):</b></p>
+                <pre>
+                    <code>
+                        &lt;ol&gt;
+                            &lt;li&gt;Preparation
+                                &lt;ul&gt;
+                                    &lt;li&gt;Gather ingredients&lt;/li&gt;
+                                    &lt;li&gt;Preheat oven&lt;/li&gt;
+                                &lt;/ul&gt;
+                            &lt;/li&gt;
+                            &lt;li&gt;Cooking&lt;/li&gt;
+                        &lt;/ol&gt;
+                    </code>
+                </pre>
+            </div>
+            <p><b>Key Points for Nested Lists:</b></p>
+            <ul>
+                <li>The nested list (&lt;ul&gt; or &lt;ol&gt;) must be placed directly inside an &lt;li&gt; element of the parent list.</li>
+                <li>Nesting can be done to multiple levels, though it is generally recommended to avoid excessive nesting for readability and maintainability.</li>
+                <li>Different list types can be combined (e.g., an unordered list nested within an ordered list item)</li>
+            </ul>
+        </section>
+        <section id="sec-2">
+            <h2>HTML Tables:</h2>
+            <p>A table is a structured set of data made up of rows and columns <b>(tabular data)</b>. A table allows you to quickly and easily look up values that indicate some kind of connection between different types of data, for example a person and their age, or a day of the week.</p>
+            <img src="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics/numbers-table.png" alt="tables-img">
+            <div id="sub-2-1">
+                <h3>Basic Tags used in Tables:</h3>
+                <ol>
+                    <li>
+                        <b>The &lt;table&gt; tag:</b> The &lt;table&gt; HTML element represents tabular data—that is, information presented in a two-dimensional table comprised of rows and columns of cells containing data.
+                    </li>
+                    <li>
+                        <b>The &lt;tr&gt; tag:</b> The <tr> HTML element defines a row of cells in a table. The row's cells can then be established using a mix of &lt;td&gt; (data cell) and &lt;th&gt; (header cell) elements.
+                    </li>
+                    <li>
+                        <b>The &lt;td&gt; tag:</b> The &lt;td&gt; HTML element defines a cell of a table that contains data and may be used as a child of the &lt;tr&gt; element.
+                    </li>
+                    <li>
+                        <b>The &lt;th&gt; tag:</b>: The &lt;th&gt; HTML element defines a cell as the header of a group of table cells and may be used as a child of the &lt;tr&gt; element.  
+                    </li>
+                </ol>
+
+                <p><b>Example of Table:</b></p>
+                <pre>
+                    <code>
+                        &lt;table border="1"&gt;         
+                                &lt;tr&gt;
+                                    &lt;th&gt;Item&lt;/th&gt;
+                                    &lt;th&gt;Quanitity&lt;/th&gt;
+                                    &lt;th&gt;Price&lt;/th&gt;
+                                &lt;/tr&gt;
+                                &lt;tr&gt;
+                                    &lt;td&gt;Apple&lt;/td&gt;
+                                    &lt;td&gt;10&lt;/td&gt;
+                                    &lt;td&gt;$1.00&lt;/td&gt;
+                                &lt;/tr&gt;
+                                &lt;tr&gt;
+                                    &lt;td&gt;Orange&lt;/td&gt;
+                                    &lt;td&gt;5&lt;/td&gt;
+                                    &lt;td&gt;$1.50&lt;/td&gt;
+                                &lt;/tr&gt;       
+                                &lt;tr&gt;
+                                    &lt;td&gt;Total&lt;/td&gt;
+                                    &lt;td&gt;15&lt;/td&gt;
+                                    &lt;td&gt;$2.50&lt;/td&gt;
+                                &lt;/tr&gt;       
+                        &lt;/table&gt;
+                    </code>
+                </pre>
+            </div>
+            <div id="sub-2-2">
+                <h3>Table Sections:</h3>
+                <p>Table sections used to group one or more table rows together into one single block.HTML defines three elements to be used for defining sections within a &lt;table&gt; element.</p>
+                <p>They are as follows, abiding by the general layout of content:</p>
+                <ul>
+                    <li><b>&lt;thead&gt; - </b> represents the <b>header section</b> of a table.</li>
+                    <p>The thead element represents the block of rows that consist of the column labels (headers) and any ancillary non-header cells for the parent table element.</p>
+                    <li><b>&lt;tfoot&gt; - </b> represents the <b>footer  section</b> of a table.</li>
+                    <p>The <tfoot> element is typically used to hold summaries of the data of a table.</p>
+                    <li><b>&lt;tfoot&gt; -</b> represents the <b>body section</b> of a table, that contains the actual data.</li>
+                    <p>The tbody element represents a block of rows that consist of a body of data for the parent table element...</p>
+                </ul>
+                <p><b>Example: </b></p>
+                <pre>
+                    <code>
+                        &lt;table border="1"&gt;
+                            &lt;thead&gt;
+                                &lt;tr&gt;
+                                    &lt;th&gt;Item&lt;/th&gt;
+                                    &lt;th&gt;Quanitity&lt;/th&gt;
+                                    &lt;th&gt;Price&lt;/th&gt;
+                                &lt;/tr&gt;
+                            &lt;/thead&gt;
+                            &lt;tbody&gt;
+                                &lt;tr&gt;
+                                    &lt;td&gt;Apple&lt;/td&gt;
+                                    &lt;td&gt;10&lt;/td&gt;
+                                    &lt;td&gt;$1.00&lt;/td&gt;
+                                &lt;/tr&gt;
+                                &lt;tr&gt;
+                                    &lt;td&gt;Orange&lt;/td&gt;
+                                    &lt;td&gt;5&lt;/td&gt;
+                                    &lt;td&gt;$1.50&lt;/td&gt;
+                                &lt;/tr&gt; 
+                            &lt;tbody&gt;
+                            &lt;tfoot&gt;
+                                &lt;tr&gt;
+                                    &lt;td&gt;Total&lt;/td&gt;
+                                    &lt;td&gt;15&lt;/td&gt;
+                                    &lt;td&gt;$2.50&lt;/td&gt;
+                                &lt;/tr&gt;  
+                            &lt;/tfoot&gt;
+                        &lt;/table&gt;
+                    </code>
+                </pre>
+            </div>
+            <div id="sub-2-3">
+                <h3>Attributes Of An HTML Table Tag</h3>
+                <p>Apart from the basic syntax, HTML table tag also contains multiple attributes that are used for making the page more attractive and visually appealing to the users. Let us understand the different types of attributes and their uses with the help of the table written below.</p>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th colspan="3">Attributes Of An HTML Table Tag</th>
+                        </tr>
+                        <tr>
+                            <th>Attribute</th>
+                            <th>Description</th>
+                            <th>Syntax</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>border</td>
+                            <td>Used for setting the width of the border around the table.</td>
+                            <td>&lt;table border=”1″&gt; creates a table with borders.</td>
+                        </tr>
+                        <tr>
+                            <td>colspan</td>
+                            <td>Specifies the number of columns a table cell should span</td>
+                            <td>&lt;td colspan="2"&gt;Total&lt;/td&gt;</td>
+                        </tr>
+                        <tr>
+                            <td>rowspan</td>
+                            <td>Specifies the number of rows a table cell should span</td>
+                            <td>&lt;td rowspan="2"&gt;Total&lt;/td&gt;</td>
+                        </tr>
+                        <tr>
+                            <td>cellpadding	</td>
+                            <td>Sets the desired amount of space between the cell content and its border.</td>
+                            <td>&lt;table cellpadding=”5″&gt; adds space inside cells.</td>
+                        </tr>
+                        <tr>
+                            <td>cellspacing</td>
+                            <td>Sets the amount of space between individual table cells.</td>
+                            <td>&lt;table cellspacing=”5″&gt; adds space between cells.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <br><br>
+    <hr>
+    <footer>
+        <a href="day2.html">Prev Section</a>
+        <a href="day4.html">Next Section</a>
+        <p>Copyright &copy; All rights are reserved</p>
+    </footer> 
+</body>
+</html>

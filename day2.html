@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML: Introduction</title>
+</head>
+<body>
+    <header>
+        <h2>Web Development Course</h2>
+        <!-- Todo: use nav tag -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Day1: Introduction to Web & How Internet Works</a></li>
+                <li><a href="day2.html">Day2:Introduction to HTML</a></li>
+                <li><a href="day3.html">Lecture-3: HTML Lists and Tables</a></li>
+                <li><a href="day4.html">Lecture-4: File Path System</a></li>
+                <li><a href="day5.html">Lecture-5: HTML Forms</a></li>
+                <li><a href="day6.html">Lecture-6: HTML Media</a></li>
+            </ul>
+
+            <hr>
+            <h3>Topics Covered In this section</h3>
+            <ul>
+                <li><a href="#sec-1">What is HTML</a></li>
+                <li><a href="#sec-2">Installations</a></li>
+                <li><a href="#sec-3">The Heading (&lt;h1&gt; to &lt;h6&gt;)</a></li>
+                <li><a href="#sec-4">The Paragraph (&lt;p&gt;)</a></li>
+                <li><a href="#sec-5"> HTML Horizontal Rules</a></li>
+                <li><a href="#sec-6">The Line Break Tag</a></li>
+                <li><a href="#sec-7">List Elements</a></li>
+                <li><a href="#sec-8">The Anchor Tag</a>
+                    <ul>
+                        <li><a href="#sub-1">The target Attribute</a></li>
+                    </ul>
+                </li>
+                <li><a href="#sec-9">The Image Tag</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <center><h1>Introdction to HTML</h1></center>
+        <hr>
+        <section id="sec-1" >
+            <h2>HTML : Hyper Text Markup Language</h2>
+            <p>HTML stands for <b>HyperText Markup Language</b>. It is the standard language used to create and structure the content of a webpage.</p>
+            <ul>
+                <li><b>HyperText:</b> This refers to the ability to create links that connect web pages to one another, making the web a connected "web" of information.</li>
+                <li><b>Markup Language:</b> This means you use "tags" to surround your content, giving that content meaning and structure. You are "marking up" a plain text document.</li>
+            </ul>
+
+            <p>First Website:</p>
+            <a href="https://info.cern.ch/hypertext/WWW/TheProject.html">https://info.cern.ch/hypertext/WWW/TheProject.html</a>
+        </section>
+
+        <section id="sec-2">
+            <p>Install Requires Software:</p>
+            <ol>
+                <li>
+                    <h3>Install Visual Studio Code</h3>
+                    <p>This is a free piece of software from Microsoft that you will use to write your code.</p>
+                    <a href="https://code.visualstudio.com/">https://code.visualstudio.com/</a>
+                </li>
+                <li>
+                    <h3>Install Visual Studio COde Extensions</h3>
+                    <a href="https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server">Live Preview</a>
+                    <a href="https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode">Prettier</a>
+                    <p>Live Server</p>
+                </li>
+            </ol>
+        </section>
+        <h2>Some Basic HTML Tags</h2>
+        <section id="sec-3">
+            <h2>1: The Heading (&lt;h1&gt; to &lt;h6&gt;)</h2>
+            <p><b>What it is:</b> Headings are tags used to define titles and subtitles on your page. They are crucial for creating a logical hierarchy and outline for your content.</p>
+            <pre>
+                <code>
+                    &lt;h1&gt;Heading 1&lt;/h1&gt;
+                    &lt;h2&gt;Heading 2&lt;/h2&gt;
+                    &lt;h3&gt;Heading 3&lt;/h3&gt;
+                    &lt;h4&gt;Heading 4&lt;/h4&gt;
+                    &lt;h5&gt;Heading 5&lt;/h5&gt;
+                    &lt;h6&gt;Heading 6&lt;/h6&gt;
+                </code>
+            </pre>
+            <ul>
+                <li>&lt;h1&gt;: The most important heading, typically used only once per page for the main title.</li>
+                <li>&lt;h2&gt;: A major section heading.</li>
+                <li>&lt;h3&gt; :A sub-section heading under an &lt;h2&gt;.</li>
+                <li>...and so on, down to &lt;h6&gt;, the least important heading.</li>
+            </ul>
+            <p><b>The Purpose:</b> To structure your document in a way that is understandable to both humans and machines (like search engines and screen readers). It is <b>not</b> just for making text big; it is for giving the text structural importance.</p>
+        </section>
+        <br>
+        <section id="sec-4">
+            <h2>2: The Paragraph (&lt;p&gt;)</h2>
+            <p><b>What it is:</b> The paragraph tag is the most common tag you'll use. It's for grouping sentences and blocks of text together.</p>
+            <p><b>The Tag: &lt;p&gt;</b></p>
+            <p><b>The Purpose:</b> To define a distinct paragraph of text. Browsers automatically add a little bit of space before and after a &lt;p&gt; element, separating it from other content. You should not use multiple line breaks; you should use multiple &lt;p&gt; tags.</p>
+            <pre>
+                <code>
+                    &lt;p&gt;This is the first paragraph. It contains several sentences about a topic.&lt;/p&gt;
+                    &lt;p&gt;This is a second, separate paragraph. The browser will display it with a space between it and the first one.&lt;/p&gt;
+                </code>
+            </pre>
+        </section>
+        <section id="sec-5">
+            <h2>3: HTML Horizontal Rules</h2>
+            <p>The &lt;hr&gt; tag defines a thematic break in an HTML page, and is most often displayed as a horizontal rule.</p>
+            <p>The &lt;hr&gt; element is used to separate content (or define a change) in an HTML page:</p>
+            <pre>
+                <code>
+                    &lt;p&gt; is the first topic.&lt;/p&gt;
+                    &lt;hr /&gt;
+                    &lt;p&gt; This is a completely different topic. &lt;/p&gt; 
+                </code>
+            </pre>
+        </section>
+        <section id="sec-6">
+            <h2>4: The Line Break Tag:</h2>
+            <p>This tag tells the browser, "Stop writing on this line and immediately start on the next one." It's like hitting the Enter key once in a poem or an address.</p>
+            <ul>
+                <li><b>Purpose:</b> Creates a single line break.</li>
+                <li>Example: codeHTML</li>
+                <li>List</li>
+            </ul>
+            <pre>
+                <code>
+                    &lt;p&gt;21B Baker Street&lt;br&gt;
+                        London, England &lt;/p&gt;
+                </code>
+            </pre>
+        </section>
+        <section id="sec-7">
+            <h2>5: List Elements (&lt;ul&gt;, &gt;ol;&gt;, &lt;li&gt;)</h2>
+            <p><b>What it is:</b> These tags are used to create lists. This is a perfect example of nesting.</p>
+            <p><b>The Tags:</b></p>
+            <ul>
+                <li>&lt;ul&gt;: An <b>Unordered List</b>. It creates a bulleted list.</li>
+                <li>&gt;ol;&gt;: An <b>Ordered List</b>. It creates a numbered list.</li>
+                <li>&lt;li&gt;: A <b>List</b> Item. Each item in either type of list must be wrapped in an &lt;li&gt; tag.</li>
+            </ul>
+            <p><b>The Purpose: To group related items together in a list format.</b></p>
+            <p><b>Example (Nesting in action)</b></p>
+            <p>The &lt;li&gt; elements are nested as children inside the &lt;ul&gt; parent.</p>
+            <pre>
+                <code>
+                    &lt;ul&gt;
+                        &lt;li&gt;Tea Bag&lt;/li&gt;
+                        &lt;li&gt;Water&lt;/li&gt;
+                        &lt;li&gt;Sugar&lt;/li&gt;
+                        &lt;li&gt;Milk&lt;/li&gt;
+                    &lt;/ul&gt;
+
+
+
+                    &lt;ol&gt;
+                        &lt;li&gt;First, boil the water in a kettle.&lt;/li&gt;
+                        &lt;li&gt;Add tea bag, sugar and milk into it&lt;/li&gt;
+                        &lt;li&gt;Keep boiling it for 5 minutes &lt;/li&gt;
+                        &lt;li&gt;Serve the tea by pouring it into cup&lt;/li&gt;
+                    &lt;/ol&gt;
+                </code>
+            </pre>
+        </section>
+        <section id="sec-8">
+            <h2>6: The Anchor Tag (&lt;a&gt;)</h2>
+            <p><b>What it is:</b> The Anchor tag is what makes the web "hypertext." It is used to create a hyperlink to another webpage, a file, or a location within the same page.</p>
+            <p><b>The Tag: &lt;a&gt;</b></p>
+            <p><b>The Purpose:</b> To make text (or an image) clickable, allowing users to navigate. It requires an <b>attribute</b> called <b>href( hypertext reference)</b> to specify the destination URL.</p>
+            <pre>
+                <code>
+                    &lt;a href="https://www.coderarmy.in/"&gt;Vist Coder Army&lt;/a&gt;
+                </code>
+            </pre>
+
+            <div id="sub-1">
+                <h3>HTML Links - The target Attribute</h3>
+                <p>By default, the linked page will be displayed in the current browser window. To change this, you must specify another target for the link.</p>
+                <p>The <i>target</i> attribute specifies where to open the linked document.</p>
+                <p>The <i>target</i> attribute can have one of the following values:</p>
+                <ul>
+                    <li><i>_self</i> - Default. Opens the document in the same window/tab as it was clicked</li>
+                    <li><i>_blank</i> - Opens the document in a new window or tab</li>
+                </ul>
+            </div>
+        </section>
+        <section id="sec-9">
+            <h2>7: The Image Tag (&lt;img&gt;)</h2>
+            <p><b>What it is:</b> The Image tag is a <b>self-closing tag</b> used to embed an image onto your page.</p>
+            <p><b>The Tag: &lt;img&gt;b></p>
+            <p><b>The Purpose</b>: To display a visual image. It requires two main attributes:</p>
+            <ul>
+                <li>src (source): The path or URL to the image file. This is mandatory.</li>
+                <li>alt (alternative text): A description of the image. This is vital for accessibility (screen readers for the visually impaired will read this out) and for when the image fails to load.</li>
+            </ul>
+            <pre>
+                <code>
+                    &lt;img src="https://cdn.britannica.com/16/234216-050-C66F8665/beagle-hound-dog.jpg" height="300px" width="300px" alt="This is Dog Photo"&gt;
+                </code>
+            </pre>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <a href="index.html">Prev Section</a>
+        <a href="day3.html">Next Section</a>
+        <p>Copyright &copy; All rights are reserved</p>
+    </footer> 
+</body>
+</html>

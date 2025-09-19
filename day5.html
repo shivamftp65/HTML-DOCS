@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h2>Web Development Course</h2>
+        <!-- Todo: use nav tag -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Day1: Introduction to Web & How Internet Works</a></li>
+                <li><a href="day2.html">Day2:Introduction to HTML</a></li>
+                <li><a href="day3.html">Lecture-3: HTML Lists and Tables</a></li>
+                <li><a href="day4.html">Lecture-4: File Path System</a></li>
+                <li><a href="day5.html">Lecture-5: HTML Forms</a></li>
+                <li><a href="day6.html">Lecture-6: HTML Media</a></li>
+            </ul>
+
+            <hr>
+            <h3>Topics Covered In this Section</h3>
+            <ul>
+                <li><a href="#sec-1">The First Principle: The Web Needs to Be a Two-Way Street</a></li>
+                <li><a href="#sec-2">The &lt;input&gt; Element: The Box for Your Stuff</a></li>
+                <li><a href="#sec-3">The Need for Meaning - The &lt;label&gt;</a></li>
+                <li><a href="#sec-4">The Need for Connection - id and for</a></li>
+                <li><a href="#sec-5">The Need for Submission - The &lt;form&gt; and submit</a></li>
+                <li><a href="#sec-6">The Need for Data Identification - The name Attribute</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <center><h1>Forms in HTML</h1></center>
+
+        <section id="sec-1">
+            <h2>The First Principle: The Web Needs to Be a Two-Way Street</h2>
+            <p>The fundamental truth is that a website isn't just a brochure for you to read. For the web to be useful, it needs a way to <b>collect information from the user</b> and send it back to the server.</p>
+            <p>Without this, you couldn't log in, search for a video, buy a product, post a comment, or send a message. The web would be a read-only library.</p>
+            <h3>The Code Problem</h3>
+            <p>How do we create a standardized, reliable system to:</p>
+            <ol>
+                <li><b>Display </b>interactive fields for a user to fill in (text boxes, checkboxes, dropdowns).</li>
+                <li><b>Package </b>the user's data neatly.</li>
+                <li><b>Send</b> that package to a specific destination on a server.</li>
+                <li><b>Tell</b> the server how the data is being sent.</li>
+            </ol>
+            <p>The logical solution to this entire propblem is the HTML &lt;form&gt;</p>
+        </section>
+
+        <section id="sec-2">
+            <h2>The &lt;input&gt; Element: The Box for Your Stuff</h2>
+            <p>This is the most common form tag. It's a self-closing tag that creates an input field. Its behavior changes based on its type attribute.</p>
+            <p>The most basic type is text.</p>
+            <p>&lt;input type="text"&gt;</p>
+
+            <pre>
+                <code>
+                    &lt;form&gt;
+                        &lt;input type="text"&gt;
+                    &lt;/form&gt;
+                </code>
+            </pre>
+        </section>
+
+        <section id="sec-3">
+            <h2>The Need for Meaning - The &lt;label&gt;</h2>
+            <p><b>The Problem:</b> We have a box, but the user has no idea what they are supposed to type into it. Is it for a name? An email? A search query? The box is meaningless without a description.</p>
+            <p><b>The Solution:</b> We need to add a descriptive piece of text. The correct HTML tag for this is the &lt;label&gt;. It's a tag specifically designed to be the title for a form field.</p>
+            <h5>Let's add a lebel:</h5>
+            <p>codeHTML</p>
+            <pre>
+                <code>
+                    &lt;label&gt;First Name:&lt;/label&gt;
+                    &lt;input type="text"&gt;
+                </code>
+            </pre>
+            <p><b>Result:</b> This is better! Now the user sees "First Name:" next to the box and knows what to type. But the &lt;label&gt; and the &lt;input&gt; are still two completely separate, unrelated things. The browser doesn't know they belong together</p>
+            
+        </section>
+
+        <section id="sec-4">
+            <h2>The Need for Connection - id and for</h2>
+            <p><b>The Problem:</b> How can we create a direct, unbreakable link between the label "First Name:" and its specific input box? We need this for two reasons:</p>
+            <ol>
+                <li><b>Usability:</b> It would be great if a user could click on the text of the label to activate the input box.</li>
+                <li><b>Accessibility: </b>Screen readers for visually impaired users need to know which label describes which input so they can announce it correctly.</li>
+            </ol>
+            <p><b>The Solution:</b> we need a unique naming system.</p>
+            <ol>
+                <li>First, we give our input box a unique name that no other element on the page has. The attribute for a unique name is id. Let's give it an id of "firstName".</li>
+                <li>Next, we tell the label which element it is for. The for attribute on the label must match the id of the input.</li>
+            </ol>
+            <h5>Let's connect them:</h5>
+            <pre>
+                <code>
+                    &lt;label for="firstName"&gt;First Name:&lt;/label&gt;
+                    &lt;input type="text" id="firstName"&gt;
+                </code>
+            </pre>
+        </section>
+
+        <section id="sec-5">
+            <h2>The Need for Submission - The &lt;form&gt; and submit</h2>
+            <ul>
+                <li><b>The Problem: </b> We have a field for the user to fill out, but we have no way for them to actually submit this information. We need a container for our fields and a "Go" button.</li>
+                <li><b>The Solution:</b>
+                    <ol>
+                        <li>We wrap all our form fields in a &lt;form&gt; tag. This tag acts as the main container that tells the browser, "Everything inside here is part of one single submission."</li>
+                        <li>We add a button that tells the form to submit. The simplest way is &lt;input type="submit"&gt;.</li>
+                    </ol>
+                </li>
+            </ul>
+            <h5>Let's build the form structure:</h5>
+            <p>codeHTML</p>
+            <pre>
+                <code>
+                    &lt;form&gt;
+                        &lt;label for="firstName"&gt Name:&lt;/label&gt;
+                        &lt;input type="text" id="firstName"&gt;
+
+                        &lt;br&lt;&lt;br&gt; &lt;!-- We'll use simple line breaks for spacing for now --&gt;
+
+                        &lt;label for="lastName">Last Name:&lt;/label&gt;
+                        &lt;input type="text" id="lastName"&gt;
+
+                        &lt;br&gt;&lt;br&gt;
+                        &lt;input type="submit"&gt;
+                    &lt;/form&gt;
+                </code>
+            </pre>
+            <p><b>Result:</b> We now have a complete visual form with two fields and a submit button. When you click the button, the page reloads, but the data doesn't go anywhere yet.</p>
+        </section>
+
+        <section id="sec-6">
+            <h2>The Need for Data Identification - The name Attribute</h2>
+            <p><b>The Problem</b>: When the form is submitted, the browser needs to package the data to send to a server. How does it label the data? If a user types "Arjun" in the first box, how does the server know that "Arjun" is the firstName? The id attribute is only for use within the page; it is not sent to the server.</p>
+            <p><b>The Solution</b>: We need another attribute whose sole purpose is to be the "data label" or the "key" for the submitted value. This is the name attribute.</p>
+            <p><b>Let's add names to our inputs:</b></p>
+            <pre>
+                <code>
+                    &lt;form>
+                        &lt;label for="firstName">First Name:&lt;/label&gt;
+                        &lt;input type="text" id="firstName" name="firstName"&gt;
+
+                        &lt;br>&lt;br&gt;
+                        &lt;label for="lastName"&gt;Last Name:&lt;/label&gt;
+                        &lt;input type="text" id="lastName" name="lastName"&gt;
+
+                        &lt;br&gt;&lt;br&gt;
+
+                        &lt;input type="submit"&gt;
+                    &lt;/form&gt;
+                </code>
+            </pre>
+            <p><b>Result:</b> Now we have a truly functional form, ready to send meaningful data. When submitted, the browser will create a package that looks like this:</p>
+            <ul>
+                <li>firstName = (whatever the user typed)</li>
+                <li>lastName = (whatever the user typed)</li>
+            </ul> 
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <a href="day4.html">Prev Section</a>
+        <a href="day6.html">Next Section</a>
+        <p>Copyright &copy; All rights are reserved</p>
+    </footer> 
+</body>
+</html>

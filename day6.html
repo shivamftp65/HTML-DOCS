@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h2>Web Development Course</h2>
+        <!-- Todo: use nav tag -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Day1: Introduction to Web & How Internet Works</a></li>
+                <li><a href="day2.html">Day2:Introduction to HTML</a></li>
+                <li><a href="day3.html">Lecture-3: HTML Lists and Tables</a></li>
+                <li><a href="day4.html">Lecture-4: File Path System</a></li>
+                <li><a href="day5.html">Lecture-5: HTML Forms</a></li>
+                <li><a href="day6.html">Lecture-6: HTML Media</a></li>
+            </ul>
+
+            <hr>
+            <h3>Topics Covered In this Section</h3>
+            <ul>
+                <li><a href="#sec-1">First Principle: The Web is More Than Text and Images</a></li>
+                <li><a href="#sec-2">The Core Problem</a></li>
+                <li><a href="#sec-3">The Logical Solution</a></li>
+                <li><a href="#sec-4">The Basics - Getting a Video on the Page</a></li>
+                <li><a href="#sec-5">The controls Attribute</a></li>
+                <li><a href="#sec-6">Intermediate - Gaining More Control with Attributes</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <center><h1>HTML MEDIA</h1></center>
+
+        <section id="sec-1">
+            <h2>First Principle: The Web is More Than Text and Images</h2>
+            <p>The fundamental truth is that a webpage should be able to deliver any kind of content, not just static text and pictures. For years, this was a major problem. To play a video or audio file, browsers had to rely on third-party plugins like Adobe Flash, QuickTime, or Silverlight. This was inefficient, insecure, and inconsistent across different computers.</p>
+        </section>
+
+        <section id="sec-2">
+            <h2>The Core Problem</h2>
+            <p>How can we embed video and audio into a webpage in a standardized, native, and plugin-free way? We need a universal system that works on every modern browser, from a desktop PC to a mobile phone, without requiring the user to install anything extra.</p>
+        </section>
+        <section id="sec-3">
+            <h2>The Logical Solution: The HTML5 &lt;video&gt; and &lt;audio&gt; Tags</h2>
+            <p>The solution was to create dedicated HTML tags whose sole purpose is to embed and control media.</p>
+        </section>
+        <hr>
+        <section id="sec-4">
+            <h2>Part 1: The Basics - Getting a Video on the Page</h2>
+            <p>The star of the show is the &lt;video&gt; tag. At its simplest, it just needs to know the source of the video file.</p>
+            <p>codeHTML</p>
+            <p>downloadcontent_copy</p>
+            <p>expand_less</p>
+            <pre>
+                <code>
+                    &lt;!-- This is the most basic implementation --&gt;
+                    &lt;video src="my-awesome-video.mp4"&gt;&lt;/video&gt;
+                </code>
+            </pre>
+            <p><b>The Problem We Immediately Face:</b> If you put this on a page, you'll just see the first frame of the video as a static image. You can't play it, pause it, or change the volume. It's not a video player; it's just a video frame.</p>
+            <p><b>The Solution:</b> We need to add player controls. The browser has a beautiful set of default controls built-in, and we can turn them on with a simple attribute.</p>
+        </section>
+        
+        <section id="sec-5">
+            <h2>The controls Attribute: The Magic Switch</h2>
+            <p>The controls attribute is a boolean attribute. You don't need to set it to a value (controls="true" is unnecessary); its mere presence turns the feature on</p>
+            <p>code Html</p>
+            <p>downloadcontent_copy</p>
+            <p>expand_less</p>
+            <p>IGNORE_WHEN_COPYING_START</p>
+            <p>IGNORE_WHEN_COPYING_END</p>
+            <pre>
+                <code>
+                    &lt;video src="my-awesome-video.mp4" controls&gt;&lt;/video&gt;
+                </code>
+            </pre>
+            <p><b>Result:</b>  You now have a fully functional video player on your page, complete with a play/pause button, a timeline scrubber, volume controls, and a fullscreen option. This is the simplest, most effective way to embed a video.</p>
+        </section>
+        <hr>
+        <section id="sec-6">
+            <h2>Part 2: Intermediate - Gaining More Control with Attributes</h2>
+            <p></p>
+            <ul>
+                <li>
+                    <b>width and height</b>: Just like with an &lt;img&gt; tag, you can set the dimensions of the player. code Html
+                    <p>downloadcontent_copy</p>
+                    <p>expand_less</p>
+                    <p>IGNORE_WHEN_COPYING_START</p>
+                    <p>IGNORE_WHEN_COPYING_END</p>
+                    <pre>
+                        <code>
+                            &lt;video src="video.mp4" width="640" height="360" controls&gt;&lt;/video&gt;
+                        </code>
+                    </pre>
+                </li>
+                <li>
+                    <b>autoplay: </b>This attribute will make the video start playing as soon as the page loads. code Html
+                    <b>CRITICAL CAVEAT:</b> Modern browsers (Chrome, Safari, Firefox) will block autoplay with sound because it's a terrible user experience. To make autoplay work, you almost always have to add the muted attribute as well
+                    <p>downloadcontent_copy</p>
+                    <p>expand_less</p>
+                    <p>IGNORE_WHEN_COPYING_START</p>
+                    <p>IGNORE_WHEN_COPYING_END</p>
+                    <pre>
+                        <code>
+                            &lt;!-- This will autoplay, but with no sound --&gt;
+                            &lt;video src="video.mp4" autoplay muted controls&gt;&lt;/video&gt;
+                        </code>
+                    </pre>
+                </li>
+                <li><b>loop:</b> Makes the video automatically restart from the beginning when it finishes. Great for background videos.</li>
+                <li><b>poster</b> This is a fantastic feature for user experience. It specifies an image to display before the video is played, just like a YouTube thumbnail. code Html</li>
+                <p>downloadcontent_copy</p>
+                <p>expand_less</p>
+                <p>IGNORE_WHEN_COPYING_START</p>
+                <p>IGNORE_WHEN_COPYING_END</p>
+                <pre>
+                    <code>
+                        &lt;video src="video.mp4" poster="images/video-thumbnail.jpg" controls&gt;&lt;/video&gt;
+                    </code>
+                </pre>
+            </ul>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <a href="day5.html">Prev Section</a>
+        <p>Copyright &copy; All rights are reserved</p>
+    </footer> 
+</body>
+</html>
